@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Погода — Прогноз</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-default page-enter">
+  <div id="fx" class="fx" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="index.html">Погода</a>
+      <nav aria-label="Основна навігація">
+        <a href="index.html">Сьогодні</a>
+        <a href="forecast.html" aria-current="page">Прогноз</a>
+        <a href="bomb.html">Сапер</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <form id="search-form" class="search" role="search">
+      <label class="visually-hidden" for="city-input">Місто</label>
+      <input id="city-input" type="search" placeholder="Введіть місто" autocomplete="off">
+      <button type="submit" class="btn">Знайти</button>
+    </form>
+
+    <section id="result" aria-live="polite"></section>
+  </main>
+
+  <script type="module" src="js/forecast.js"></script>
+  <script src="js/transition.js"></script>
+</body>
+
+</html>
