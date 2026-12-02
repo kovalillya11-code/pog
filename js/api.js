@@ -1,4 +1,4 @@
-import { API_KEY, BASE_URL } from './config.js';
+import { API_KEY, BASE_URL } from './config1.js';
 
 const GEO_URL = 'https://api.openweathermap.org/geo/1.0/direct';
 
